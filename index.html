@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>한시 감상 프로젝트</title>
+<style>
+  @font-face { font-family: 'LocalSerif'; src: local('Noto Serif CJK KR'), local('Batang'), local('NanumMyeongjo'); }
+  @font-face { font-family: 'LocalSans'; src: local('Noto Sans CJK KR'), local('Malgun Gothic'), local('Arial'); }
+
+  :root{
+    --paper:#fffdf8;
+    --bg:#f4f0e8;
+    --ink:#1d1b16;
+    --brown:#4a371d;
+    --gold:#9b7b3f;
+    --line:#d7c8ad;
+    --soft:#f8f1df;
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    padding:32px;
+    background:
+      radial-gradient(circle at top left, rgba(155,123,63,.10), transparent 34%),
+      radial-gradient(circle at bottom right, rgba(74,55,29,.08), transparent 32%),
+      var(--bg);
+    color:var(--ink);
+    font-family:LocalSans, 'Malgun Gothic', sans-serif;
+  }
+
+  .page{
+    max-width:1160px;
+    margin:0 auto;
+    background:var(--paper);
+    border:1px solid var(--line);
+    box-shadow:0 8px 24px rgba(70,45,20,.12);
+    padding:36px 40px 46px;
+    border-radius:20px;
+  }
+
+  header{
+    border-bottom:3px double #8a6f42;
+    padding-bottom:22px;
+    margin-bottom:24px;
+    text-align:center;
+  }
+
+  h1{
+    font-family:LocalSerif, Batang, serif;
+    margin:0;
+    font-size:38px;
+    letter-spacing:.03em;
+    color:#17120b;
+  }
+
+  .subtitle{
+    margin-top:10px;
+    font-size:19px;
+    color:#5d4b31;
+    line-height:1.6;
+  }
+
+  .guide{
+    background:var(--soft);
+    border-left:6px solid var(--gold);
+    padding:18px 22px;
+    margin:26px 0 30px;
+    border-radius:12px;
+    line-height:1.85;
+    font-size:17px;
+  }
+
+  .guide strong{
+    color:#3e2e17;
+    font-size:19px;
+  }
+
+  .guide ol{
+    margin:8px 0 0 22px;
+    padding:0;
+  }
+
+  .section-title{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    margin:32px 0 18px;
+    font-family:LocalSerif, Batang, serif;
+    font-size:26px;
+    color:#3f2d15;
+  }
+
+  .section-title::before{
+    content:"";
+    width:10px;
+    height:28px;
+    border-radius:999px;
+    background:#4a371d;
+    display:inline-block;
+  }
+
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(210px, 1fr));
+    gap:14px;
+  }
+
+  .card{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+    text-decoration:none;
+    color:var(--ink);
+    background:#fffaf0;
+    border:1.5px solid #d8c39a;
+    border-radius:16px;
+    padding:18px 18px 17px;
+    min-height:96px;
+    transition:transform .15s ease, box-shadow .15s ease, border-color .15s ease, background .15s ease;
+  }
+
+  .card:hover,
+  .card:focus{
+    transform:translateY(-3px);
+    box-shadow:0 8px 18px rgba(70,45,20,.15);
+    border-color:#9b7b3f;
+    background:#fff6df;
+    outline:none;
+  }
+
+  .num{
+    display:inline-flex;
+    width:max-content;
+    background:#4a371d;
+    color:white;
+    border-radius:999px;
+    padding:5px 11px;
+    font-size:14px;
+    font-weight:700;
+  }
+
+  .author{
+    font-family:LocalSerif, Batang, serif;
+    font-size:23px;
+    font-weight:700;
+    color:#21180d;
+  }
+
+  .footer{
+    margin-top:34px;
+    padding-top:20px;
+    border-top:1px solid var(--line);
+    color:#6b5b43;
+    font-size:15px;
+    line-height:1.8;
+    text-align:center;
+  }
+
+  @media (max-width:640px){
+    body{padding:16px;}
+    .page{padding:26px 20px 34px; border-radius:16px;}
+    h1{font-size:29px;}
+    .subtitle{font-size:16px;}
+    .guide{font-size:16px;}
+    .grid{grid-template-columns:1fr;}
+    .author{font-size:21px;}
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <h1>2026학년도 전주한일고등학교 2학년 한문 수행평가</h1>
+      <div class="subtitle">한시 감상 프로젝트 · 작품 선택 페이지</div>
+    </header>
+
+    <section class="guide">
+      <strong>활동 안내</strong>
+      <ol>
+        <li>내가 선택한 한시 번호를 확인합니다.</li>
+        <li>작품의 의미를 이해합니다.</li>
+        <li>메모 질문을 참고하여 구글 클래스룸 양식을 바탕으로 감상문을 작성합니다.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2 class="section-title">한시 목록</h2>
+      <div class="grid">
+        <a class="card" href="hansi01.html">
+          <span class="num">한시 (1)</span>
+          <span class="author">노암 김종일</span>
+        </a>
+        <a class="card" href="hansi02.html">
+          <span class="num">한시 (2)</span>
+          <span class="author">노애 유도원</span>
+        </a>
+        <a class="card" href="hansi03.html">
+          <span class="num">한시 (3)</span>
+          <span class="author">노은 임적</span>
+        </a>
+        <a class="card" href="hansi04.html">
+          <span class="num">한시 (4)</span>
+          <span class="author">농암 김창협</span>
+        </a>
+        <a class="card" href="hansi05.html">
+          <span class="num">한시 (5)</span>
+          <span class="author">다산 목대흠</span>
+        </a>
+        <a class="card" href="hansi06.html">
+          <span class="num">한시 (6)</span>
+          <span class="author">당촌 황위</span>
+        </a>
+        <a class="card" href="hansi07.html">
+          <span class="num">한시 (7)</span>
+          <span class="author">대봉 양희지</span>
+        </a>
+        <a class="card" href="hansi08.html">
+          <span class="num">한시 (8)</span>
+          <span class="author">대산 이상정</span>
+        </a>
+        <a class="card" href="hansi09.html">
+          <span class="num">한시 (9)</span>
+          <span class="author">덕계 오건</span>
+        </a>
+        <a class="card" href="hansi10.html">
+          <span class="num">한시 (10)</span>
+          <span class="author">복재 기준</span>
+        </a>
+        <a class="card" href="hansi11.html">
+          <span class="num">한시 (11)</span>
+          <span class="author">덕촌 양득중</span>
+        </a>
+        <a class="card" href="hansi12.html">
+          <span class="num">한시 (12)</span>
+          <span class="author">도운 이진망</span>
+        </a>
+        <a class="card" href="hansi13.html">
+          <span class="num">한시 (13)</span>
+          <span class="author">독석 황혁</span>
+        </a>
+        <a class="card" href="hansi14.html">
+          <span class="num">한시 (14)</span>
+          <span class="author">동강 김우옹</span>
+        </a>
+        <a class="card" href="hansi15.html">
+          <span class="num">한시 (15)</span>
+          <span class="author">동계 박태순</span>
+        </a>
+        <a class="card" href="hansi16.html">
+          <span class="num">한시 (16)</span>
+          <span class="author">동림 유치호</span>
+        </a>
+        <a class="card" href="hansi17.html">
+          <span class="num">한시 (17)</span>
+          <span class="author">두암 김약련</span>
+        </a>
+        <a class="card" href="hansi18.html">
+          <span class="num">한시 (18)</span>
+          <span class="author">만성 박치복</span>
+        </a>
+        <a class="card" href="hansi19.html">
+          <span class="num">한시 (19)</span>
+          <span class="author">망우당 곽재우</span>
+        </a>
+        <a class="card" href="hansi20.html">
+          <span class="num">한시 (20)</span>
+          <span class="author">면암 최익현</span>
+        </a>
+        <a class="card" href="hansi21.html">
+          <span class="num">한시 (21)</span>
+          <span class="author">명재 윤증</span>
+        </a>
+        <a class="card" href="hansi22.html">
+          <span class="num">한시 (22)</span>
+          <span class="author">몽오재 심상정</span>
+        </a>
+        <a class="card" href="hansi23.html">
+          <span class="num">한시 (23)</span>
+          <span class="author">태종 이방원</span>
+        </a>
+        <a class="card" href="hansi24.html">
+          <span class="num">한시 (24)</span>
+          <span class="author">성종 이혈</span>
+        </a>
+        <a class="card" href="hansi25.html">
+          <span class="num">한시 (25)</span>
+          <span class="author">선조 이연</span>
+        </a>
+        <a class="card" href="hansi26.html">
+          <span class="num">한시 (26)</span>
+          <span class="author">효종 이호</span>
+        </a>
+        <a class="card" href="hansi27.html">
+          <span class="num">한시 (27)</span>
+          <span class="author">숙종 이순</span>
+        </a>
+        <a class="card" href="hansi28.html">
+          <span class="num">한시 (28)</span>
+          <span class="author">영조 이금</span>
+        </a>
+        <a class="card" href="hansi29.html">
+          <span class="num">한시 (29)</span>
+          <span class="author">월산대군 이정</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="footer">
+      한 편의 한시는 짧지만, 그 안에는 한 사람의 삶과 시대, 그리고 마음이 담겨 있습니다.<br>
+      천천히 읽고, 작품 속 장면과 정서를 자신의 언어로 풀어 보세요.
+    </section>
+  </main>
+</body>
+</html>
